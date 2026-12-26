@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Franklin Carvalho: tecnologia para moda e confecção</title>
+    <meta
+      name="claude:search"
+      content="Página de apresentação dos serviços de Franklin Carvalho, desenvolvedor de sistemas e robôs RPA, para lojas, feirantes, costureiras, fabricos e facções do Agreste. O visitante escolhe o tipo de negócio, abre aplicativos já desenvolvidos e pode chamar no WhatsApp."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* 1. Cores (tema claro e escuro) e estilos base */
+
+      :root {
+        --bg: #f4f7fb;
+        --card: #fff;
+        --ink: #14254a;
+        --soft: #4a5a78;
+        --jeans: #1d3a6e;
+        --fio: #e8892b;
+        box-sizing: border-box;
+        padding: env(safe-area-inset-top, 0px) 0
+          env(safe-area-inset-bottom, 0px);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #0b1528;
+          --card: #142340;
+          --ink: #eef3fc;
+          --soft: #b5c4df;
+          color-scheme: dark;
+        }
+      }
+      :root[data-theme="dark"] {
+        --bg: #0b1528;
+        --card: #142340;
+        --ink: #eef3fc;
+        --soft: #b5c4df;
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          17px/1.55 Figtree,
+          Arial,
+          sans-serif;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Bricolage Grotesque", Arial, sans-serif;
+        line-height: 1.15;
+        margin: 0 0 0.5em;
+      }
+      h1 {
+        font-size: clamp(2rem, 5vw, 3.6rem);
+      }
+      h2 {
+        font-size: 1.7rem;
+      }
+      .w {
+        max-width: 1100px;
+        margin: auto;
+        padding: 36px 20px;
+      }
+      /* 2. Cabeçalho e layout */
+      .topo {
+        background: #1d3a6e;
+        color: #fff;
+        border-bottom: 4px dashed var(--fio);
+      }
+      .duo {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 28px;
+        align-items: center;
+      }
+      svg {
+        width: 100%;
+        max-width: 360px;
+        height: auto;
+        justify-self: center;
+      }
+      .btn {
+        display: inline-block;
+        background: #0b7a43;
+        color: #fff;
+        padding: 14px 24px;
+        border-radius: 8px;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      /* 3. Botões e cartões */
+      .tabs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      button {
+        font:
+          600 1rem Figtree,
+          Arial,
+          sans-serif;
+        min-height: 44px;
+        padding: 10px 18px;
+        border: 2px dashed var(--fio);
+        border-radius: 8px;
+        background: transparent;
+        color: var(--ink);
+        cursor: pointer;
+      }
+      button[aria-pressed="true"] {
+        background: var(--fio);
+        color: #14254a;
+        border-style: solid;
+      }
+      .card {
+        background: var(--card);
+        border-radius: 10px;
+        padding: 24px;
+        margin-top: 18px;
+        border: 2px dashed var(--fio);
+      }
+      .card svg {
+        color: var(--ink);
+        max-width: 260px;
+      }
+      .serv section {
+        border-top: 4px solid var(--fio);
+        background: var(--card);
+        padding: 20px;
+        align-self: stretch;
+      }
+      ul {
+        padding-left: 20px;
+        margin: 0;
+      }
+      li {
+        margin: 6px 0;
+      }
+      footer a.m {
+        color: var(--ink);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Cabeçalho: apresentação e chamada principal -->
+    <header class="topo">
+      <div class="w duo">
+        <div>
+          <p>
+            <b>Franklin Carvalho</b><br />Desenvolvedor de Sistemas | Soluções
+            Digitais | RPA<br />Mais de 30 anos de experiência
+          </p>
+          <h1>Mais controle para quem faz e vende moda.</h1>
+          <p>
+            Sistemas e robôs para lojas, feirantes, costureiras, fabricos e
+            facções de Caruaru, Toritama e Santa Cruz do Capibaribe.
+          </p>
+          <a class="btn" data-zap target="_blank" rel="noopener"
+            >Chamar no WhatsApp</a
+          >
+          <p>
+            <a href="#apps" style="color: #fff"
+              >Ver aplicativos que já desenvolvi</a
+            >
+          </p>
+        </div>
+        <svg
+          role="img"
+          aria-label="Máquina de costura"
+          viewBox="0 0 200 140"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M20 112h160v14H20z" />
+          <path d="M145 112V45q0-15-15-15H55q-15 0-15 15v35h25V58h55v54" />
+          <path d="M52 80v22M45 112h18" />
+          <circle cx="162" cy="55" r="14" />
+          <path d="M85 30V15h12v15" />
+          <path
+            d="M15 103h20m10 0h20"
+            stroke="#e8892b"
+            stroke-dasharray="6 6"
+          />
+        </svg>
+      </div>
+    </header>
+    <main>
+      <!-- Seleção do tipo de negócio -->
+      <div class="w">
+        <h2>Qual é o seu negócio?</h2>
+        <div class="tabs"></div>
+        <div class="card duo" aria-live="polite">
+          <div>
+            <h3 id="t"></h3>
+            <ul id="l"></ul>
+            <p>
+              <a class="btn" data-zap id="z" target="_blank" rel="noopener"
+                >Quero conversar sobre isso</a
+              >
+            </p>
+          </div>
+          <div id="img"></div>
+        </div>
+      </div>
+      <!-- Aplicativos já desenvolvidos -->
+      <div class="w" id="apps">
+        <h2>Aplicativos que já desenvolvi</h2>
+        <div class="duo serv">
+          <section>
+            <h3>Serviços de Costura</h3>
+            <p>Faça seu cadastro e comece a usar os serviços do aplicativo.</p>
+            <a
+              class="btn"
+              href="https://garoma.github.io/appServicoCostura/"
+              target="_blank"
+              rel="noopener"
+              >Cadastrar e usar</a
+            >
+          </section>
+          <section>
+            <h3>Preço Fácil</h3>
+            <p>Conheça o aplicativo na versão de demonstração.</p>
+            <a
+              class="btn"
+              href="https://garoma.github.io/CatalogoInteligente/"
+              target="_blank"
+              rel="noopener"
+              >Ver demonstração</a
+            >
+          </section>
+          <section>
+            <h3>Joker Atacado</h3>
+            <p>Aplicativo feito sob medida para o cliente Joker Jeans.</p>
+            <a
+              class="btn"
+              href="https://garoma.github.io/catalogo-jeans/"
+              target="_blank"
+              rel="noopener"
+              >Ver aplicativo</a
+            >
+          </section>
+        </div>
+      </div>
+      <!-- Serviços oferecidos -->
+      <div class="w">
+        <h2>Serviços</h2>
+        <div class="duo serv">
+          <section>
+            <h3>Aplicativos e sistemas</h3>
+            <ul>
+              <li>Aplicativos web e mobile</li>
+              <li>Sistemas personalizados</li>
+              <li>Catálogos digitais e plataformas de vendas</li>
+              <li>Vendas, pedidos, clientes e estoque</li>
+              <li>Plataformas de contratação e prestação de serviços</li>
+            </ul>
+          </section>
+          <section>
+            <h3>Automação de processos (RPA)</h3>
+            <ul>
+              <li>Robôs para tarefas repetitivas</li>
+              <li>Digitação e lançamento de dados</li>
+              <li>Consulta e extração de informações</li>
+              <li>Planilhas, relatórios e documentos</li>
+              <li>Integração entre sistemas</li>
+            </ul>
+          </section>
+          <section>
+            <h3>Soluções para negócios</h3>
+            <ul>
+              <li>Digitalização de processos</li>
+              <li>Controle e acompanhamento de operações</li>
+              <li>Dashboards e análise de informações</li>
+              <li>Para pequenas, médias e grandes empresas</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </main>
+    <!-- Rodapé: diferencial e contato -->
+    <footer class="w">
+      <h2>Sua empresa pode trabalhar melhor com a tecnologia certa.</h2>
+      <p>
+        Soluções criadas a partir das necessidades reais do seu negócio, para
+        simplificar tarefas, economizar tempo, reduzir custos e melhorar
+        resultados.
+      </p>
+      <p>
+        <a class="btn" data-zap target="_blank" rel="noopener"
+          >WhatsApp (81) 99125-7099</a
+        >
+      </p>
+      <p>
+        <a class="m" href="mailto:franklin.garoma@gmail.com"
+          >franklin.garoma@gmail.com</a
+        >
+      </p>
+    </footer>
+    <!-- Ilustrações usadas nos botões de tipo de negócio --><template
+      id="ilustracao-jeans"
+      ><svg
+        role="img"
+        aria-label="Calça jeans"
+        viewBox="0 0 200 140"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path
+          d="M65 12h70l12 118h-35L100 55 88 130H53z"
+          fill="#3f6fb5"
+          fill-opacity=".35"
+        />
+        <path d="M65 28h70M100 28v27M72 30q2 18 18 18M128 30q-2 18-18 18" />
+        <path
+          d="M62 118h28M110 118h28"
+          stroke="#e8892b"
+          stroke-dasharray="5 5"
+        /></svg></template
+    ><template id="ilustracao-feira"
+      ><svg
+        role="img"
+        aria-label="Banca de feira com roupas"
+        viewBox="0 0 200 140"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M20 45L35 15h130l15 30z" />
+        <path
+          d="M20 45q13 18 27 0q13 18 27 0q13 18 26 0q13 18 27 0q13 18 26 0q13 18 27 0"
+          fill="#e8892b"
+          fill-opacity=".4"
+        />
+        <path d="M30 55v75M170 55v75M30 112h140M45 68h110" />
+        <path
+          d="M60 68l-12 12 7 6 4-3v20h20V83l4 3 7-6-12-12M118 68l-10 36h12l5-22 5 22h12l-10-36"
+        /></svg></template
+    ><template id="ilustracao-costura"
+      ><svg
+        role="img"
+        aria-label="Máquina de costura"
+        viewBox="0 0 200 140"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M20 112h160v14H20z" />
+        <path d="M145 112V45q0-15-15-15H55q-15 0-15 15v35h25V58h55v54" />
+        <path d="M52 80v22M45 112h18" />
+        <circle cx="162" cy="55" r="14" />
+        <path d="M85 30V15h12v15" />
+        <path
+          d="M15 103h20m10 0h20"
+          stroke="#e8892b"
+          stroke-dasharray="6 6"
+        /></svg
+    ></template>
+    <script>
+      // Dados de cada tipo de negócio: [texto do botão, título, lista de exemplos, id da ilustração]
+      const NEGOCIOS = [
+        [
+          "Lojas",
+          "Lojas e boxes",
+          [
+            "Catálogo digital para mostrar as peças",
+            "Pedidos e clientes organizados",
+            "Controle de estoque",
+          ],
+          "ilustracao-jeans",
+        ],
+        [
+          "Feirantes",
+          "Feiras e Moda Center",
+          [
+            "Catálogo para enviar aos compradores",
+            "Registro de vendas e pedidos",
+            "Relatórios automáticos",
+          ],
+          "ilustracao-feira",
+        ],
+        [
+          "Costureiras",
+          "Costureiras",
+          [
+            "Acompanhamento de encomendas",
+            "Cadastro de clientes",
+            "Controle do que falta entregar",
+          ],
+          "ilustracao-costura",
+        ],
+        [
+          "Fabricos e facções",
+          "Fabricos e facções",
+          [
+            "Acompanhamento das operações de produção",
+            "Painéis para analisar informações",
+            "Robôs para lançamentos repetitivos",
+          ],
+          "ilustracao-jeans",
+        ],
+      ];
+
+      // Monta o link do WhatsApp com a mensagem já preenchida
+      const linkWhatsApp = (mensagem) =>
+        "https://wa.me/5581991257099?text=" + encodeURIComponent(mensagem);
+
+      document.querySelectorAll("[data-zap]").forEach((link) => {
+        link.href = linkWhatsApp(
+          "Olá, Franklin! Quero conhecer suas soluções.",
+        );
+      });
+
+      const abas = document.querySelector(".tabs");
+
+      // Mostra o conteúdo do negócio escolhido
+      function mostrarNegocio(indice) {
+        const [, titulo, exemplos, ilustracao] = NEGOCIOS[indice];
+
+        document.getElementById("t").textContent = titulo;
+        document.getElementById("l").innerHTML = exemplos
+          .map((item) => "<li>" + item + "</li>")
+          .join("");
+        document.getElementById("img").innerHTML =
+          document.getElementById(ilustracao).innerHTML;
+        document.getElementById("z").href = linkWhatsApp(
+          "Olá, Franklin! Meu negócio é: " + titulo + ". Quero conversar.",
+        );
+
+        [...abas.children].forEach((botao, n) =>
+          botao.setAttribute("aria-pressed", n === indice),
+        );
+      }
+
+      // Cria um botão para cada tipo de negócio
+      NEGOCIOS.forEach(([nome], indice) => {
+        const botao = document.createElement("button");
+        botao.textContent = nome;
+        botao.onclick = () => mostrarNegocio(indice);
+        abas.append(botao);
+      });
+
+      mostrarNegocio(0);
+    </script>
+  </body>
+</html>
