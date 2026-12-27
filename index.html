@@ -11,7 +11,6 @@
       name="claude:search"
       content="Página de apresentação dos serviços de Franklin Carvalho, desenvolvedor de sistemas e robôs RPA, para lojas, feirantes, costureiras, fabricos e facções do Agreste. O visitante escolhe o tipo de negócio, abre aplicativos já desenvolvidos e pode chamar no WhatsApp."
     />
-    <script src="https://counterapi.com/c.js?ns=garoma.github.io" async></script>
     <link
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap"
       rel="stylesheet"
@@ -154,24 +153,7 @@
       footer a.m {
         color: var(--ink);
       }
-
-      .contador-visitas {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        margin-top: 12px;
-        padding: 10px 14px;
-        border: 1px solid var(--fio);
-        border-radius: 8px;
-        color: var(--soft);
-        font-size: 0.9rem;
-      }
-      .contador-visitas strong {
-        color: var(--ink);
-      }
     </style>
-    <!-- Biblioteca oficial do contador CounterAPI (sem cadastro) -->
-    <script src="https://counterapi.com/c.js?ns=garoma.github.io" async></script>
   </head>
   <body>
     <!-- Cabeçalho: apresentação e chamada principal -->
@@ -328,13 +310,11 @@
       <p>
         <a class="m" href="mailto:franklin.garoma@gmail.com"
           >franklin.garoma@gmail.com</a
-        > 
+        >
       </p>
-      <div class="contador-visitas" aria-label="Contador de visitas do site">
-        <strong>VISITAS AO SITE:</strong>
-        <div class="counterapi" key="visitas-site" action="view"
-            style="min-height:44px; min-width:110px"></div>
-      </div>
+      <!-- Contador de visitas -->
+      <div id="contador"></div>
+
     </footer>
     <!-- Ilustrações usadas nos botões de tipo de negócio --><template
       id="ilustracao-jeans"
@@ -487,6 +467,12 @@
       });
 
       mostrarNegocio(0);
+    </script>
+
+    <script
+      data-goatcounter="https://garoma.goatcounter.com/count"
+      src="//gc.zgo.at/count.js"
+      onload="window.goatcounter.visit_count({ append: '#contador' })">
     </script>
   </body>
 </html>
