@@ -83,7 +83,7 @@
       }
       .duo {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
         gap: 28px;
         align-items: center;
       }
@@ -314,7 +314,6 @@
       </p>
       <!-- Contador de visitas -->
       <div id="contador"></div>
-
     </footer>
     <!-- Ilustrações usadas nos botões de tipo de negócio --><template
       id="ilustracao-jeans"
@@ -468,11 +467,11 @@
 
       mostrarNegocio(0);
     </script>
-
+    <!-- Contador de visitas (GoatCounter) -->
     <script
       data-goatcounter="https://garoma.goatcounter.com/count"
-      src="//gc.zgo.at/count.js"
-      onload="window.goatcounter.visit_count({ append: '#contador' })">
-    </script>
+      src="https://gc.zgo.at/count.js"
+      onload="window.goatcounter.visit_count({ append: '#contador' })"
+    ></script>
   </body>
 </html>
