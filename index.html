@@ -169,6 +169,8 @@
         color: var(--ink);
       }
     </style>
+    <!-- Biblioteca oficial do contador CounterAPI (sem cadastro) -->
+    <script src="https://counterapi.com/c.js?ns=garoma.github.io" async></script>
   </head>
   <body>
     <!-- Cabeçalho: apresentação e chamada principal -->
@@ -329,7 +331,12 @@
       </p>
       <div class="contador-visitas" aria-label="Contador de visitas do site">
         <strong>VISITAS AO SITE:</strong>
-        <div class="counterapi"></div>
+        <div
+          class="counterapi"
+          key="visitas-site"
+          label="visitas"
+          style="min-height:44px"
+        ></div>
       </div>
     </footer>
     <!-- Ilustrações usadas nos botões de tipo de negócio --><template
@@ -484,7 +491,5 @@
 
       mostrarNegocio(0);
     </script>
-    <!-- Contador compartilhado de visitas do site Garoma -->
-    <script src="https://counterapi.com/c.js?ns=garoma.github.io" async></script>
   </body>
 </html>
